@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:02:15.386603+00:00",
+  "generatedAt": "2026-12-13T10:38:57.042756+00:00",
   "samples": [
     "西游记",
     "庆余年",
@@ -17,7 +17,7 @@
   "outageGuard": false,
   "guardReason": null,
   "reusedPrevious": false,
-  "changed": false,
+  "changed": true,
   "candidates": [
     {
       "name": "360",
@@ -28,8 +28,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        799
+      ],
+      "errors": [
+        "media FetchError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "U酷",
@@ -40,8 +46,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        164
+      ],
+      "errors": [
+        "media FetchError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "优质",
@@ -52,8 +64,32 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        493
+      ],
+      "errors": [
+        "media FetchError",
+        "media FetchError",
+        "media OSError"
+      ]
+    },
+    {
+      "name": "光速",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "origin": "bundled",
+      "baseline": true,
+      "searchHits": 1,
+      "playHits": 0,
+      "catalogueOk": 1,
+      "responded": 1,
+      "latencyMs": [
+        257
+      ],
+      "errors": [
+        "media RemoteDisconnected",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "光速",
@@ -61,11 +97,17 @@
       "origin": "bundled",
       "baseline": true,
       "searchHits": 1,
-      "playHits": 1,
+      "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        233
+      ],
+      "errors": [
+        "media RemoteDisconnected",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "新浪",
@@ -76,8 +118,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        596
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "无尽",
@@ -88,8 +136,32 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        283
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
+    },
+    {
+      "name": "暴风",
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "origin": "bundled",
+      "baseline": true,
+      "searchHits": 1,
+      "playHits": 0,
+      "catalogueOk": 1,
+      "responded": 1,
+      "latencyMs": [
+        540
+      ],
+      "errors": [
+        "media FetchError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "暴风",
@@ -100,8 +172,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        463
+      ],
+      "errors": [
+        "media FetchError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "爱坤",
@@ -112,8 +190,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        639
+      ],
+      "errors": [
+        "media OSError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "电影天堂",
@@ -124,32 +208,67 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        476
+      ],
+      "errors": [
+        "media FetchError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "红牛",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
       "origin": "bundled",
       "baseline": true,
-      "searchHits": 1,
+      "searchHits": 2,
       "playHits": 1,
+      "catalogueOk": 2,
+      "responded": 2,
+      "latencyMs": [
+        365,
+        234
+      ],
+      "errors": [
+        "media ConnectionResetError",
+        "media OSError",
+        "media OSError"
+      ]
+    },
+    {
+      "name": "虎牙",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "origin": "bundled",
+      "baseline": true,
+      "searchHits": 1,
+      "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        313
+      ],
+      "errors": [
+        "media RemoteDisconnected",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "虎牙",
       "api": "https://www.huyaapi.com/api.php/provide/vod/",
       "origin": "bundled",
       "baseline": true,
-      "searchHits": 1,
-      "playHits": 1,
-      "catalogueOk": 1,
-      "responded": 1,
+      "searchHits": 0,
+      "playHits": 0,
+      "catalogueOk": 0,
+      "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "豪华",
@@ -157,11 +276,17 @@
       "origin": "bundled",
       "baseline": true,
       "searchHits": 1,
-      "playHits": 1,
+      "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        311
+      ],
+      "errors": [
+        "media RemoteDisconnected",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "速播",
@@ -172,8 +297,32 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        674
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
+    },
+    {
+      "name": "量子",
+      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "origin": "bundled",
+      "baseline": true,
+      "searchHits": 0,
+      "playHits": 0,
+      "catalogueOk": 1,
+      "responded": 1,
+      "latencyMs": [
+        671
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "量子",
@@ -184,8 +333,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        1368
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "金鹰",
@@ -193,11 +348,17 @@
       "origin": "bundled",
       "baseline": true,
       "searchHits": 1,
-      "playHits": 0,
+      "playHits": 1,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        174
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "非凡",
@@ -208,8 +369,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        868
+      ],
+      "errors": [
+        "media FetchError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "魔都",
@@ -220,8 +387,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        212
+      ],
+      "errors": [
+        "media OSError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "可可",
@@ -233,7 +406,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
+      ]
     },
     {
       "name": "ckzy",
@@ -244,8 +421,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        345
+      ],
+      "errors": [
+        "media OSError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "fox",
@@ -257,7 +440,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: FetchError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "ikun",
@@ -269,7 +456,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "优质",
@@ -280,20 +471,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
-    },
-    {
-      "name": "光速",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-      "origin": "juhe-subhub",
-      "baseline": false,
-      "searchHits": 0,
-      "playHits": 0,
-      "catalogueOk": 0,
-      "responded": 0,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        505
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "卧龙",
@@ -304,8 +489,14 @@
       "playHits": 0,
       "catalogueOk": 0,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        985
+      ],
+      "errors": [
+        "西游记: JSONDecodeError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "天空",
@@ -315,9 +506,13 @@
       "searchHits": 0,
       "playHits": 0,
       "catalogueOk": 0,
-      "responded": 1,
+      "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: FetchError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "快看",
@@ -329,7 +524,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: SSLEOFError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "无尽",
@@ -340,8 +539,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        190
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "闪电",
@@ -352,8 +557,14 @@
       "playHits": 0,
       "catalogueOk": 0,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        218
+      ],
+      "errors": [
+        "西游记: JSONDecodeError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "鱼乐",
@@ -365,7 +576,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
+      ]
     },
     {
       "name": "创享",
@@ -377,7 +592,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: FetchError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "四圈",
@@ -389,7 +608,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
+      ]
     },
     {
       "name": "影视极速直连",
@@ -400,8 +623,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        316
+      ],
+      "errors": [
+        "media RemoteDisconnected",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "影视索尼直连",
@@ -411,9 +640,15 @@
       "searchHits": 0,
       "playHits": 0,
       "catalogueOk": 0,
-      "responded": 0,
-      "latencyMs": [],
-      "errors": []
+      "responded": 1,
+      "latencyMs": [
+        301
+      ],
+      "errors": [
+        "西游记: JSONDecodeError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "快帆",
@@ -425,7 +660,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
+      ]
     },
     {
       "name": "无尽",
@@ -436,8 +675,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        220
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "旺旺",
@@ -448,8 +693,14 @@
       "playHits": 0,
       "catalogueOk": 0,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        660
+      ],
+      "errors": [
+        "西游记: JSONDecodeError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "樱花",
@@ -461,7 +712,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: FetchError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "海外看",
@@ -473,7 +728,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: SSLCertVerificationError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "艾旦",
@@ -484,8 +743,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        2862
+      ],
+      "errors": [
+        "media OSError",
+        "media FetchError",
+        "media OSError"
+      ]
     },
     {
       "name": "茅台",
@@ -497,7 +762,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: SSLError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "黑木耳",
@@ -509,19 +778,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
-    },
-    {
-      "name": "暴风",
-      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-      "origin": "juhe-subhub",
-      "baseline": false,
-      "searchHits": 1,
-      "playHits": 0,
-      "catalogueOk": 1,
-      "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "柚子",
@@ -532,8 +793,14 @@
       "playHits": 0,
       "catalogueOk": 0,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        657
+      ],
+      "errors": [
+        "西游记: JSONDecodeError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "百度",
@@ -544,8 +811,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        1472
+      ],
+      "errors": [
+        "media FetchError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "索尼",
@@ -557,7 +830,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "量子",
@@ -566,10 +843,16 @@
       "baseline": false,
       "searchHits": 0,
       "playHits": 0,
-      "catalogueOk": 0,
-      "responded": 0,
-      "latencyMs": [],
-      "errors": []
+      "catalogueOk": 1,
+      "responded": 1,
+      "latencyMs": [
+        1134
+      ],
+      "errors": [
+        "庆余年: OSError",
+        "开端: OSError",
+        "狂飙: OSError"
+      ]
     },
     {
       "name": "奇虎",
@@ -581,19 +864,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
-    },
-    {
-      "name": "虎牙",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "origin": "juhe-subhub",
-      "baseline": false,
-      "searchHits": 0,
-      "playHits": 0,
-      "catalogueOk": 0,
-      "responded": 0,
-      "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
+      ]
     },
     {
       "name": "熊掌",
@@ -605,7 +880,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
+      ]
     },
     {
       "name": "淘片",
@@ -616,8 +895,14 @@
       "playHits": 0,
       "catalogueOk": 1,
       "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "latencyMs": [
+        413
+      ],
+      "errors": [
+        "media FetchError",
+        "media OSError",
+        "media OSError"
+      ]
     },
     {
       "name": "飞速",
@@ -629,19 +914,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
-    },
-    {
-      "name": "量子",
-      "api": "https://lzizy1.com/api.php/provide/vod/",
-      "origin": "juhe-subhub",
-      "baseline": false,
-      "searchHits": 0,
-      "playHits": 0,
-      "catalogueOk": 1,
-      "responded": 1,
-      "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: SSLCertVerificationError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     },
     {
       "name": "四九",
@@ -653,7 +930,11 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
+      ]
     },
     {
       "name": "初恋",
@@ -665,17 +946,21 @@
       "catalogueOk": 0,
       "responded": 0,
       "latencyMs": [],
-      "errors": []
+      "errors": [
+        "西游记: SSLCertVerificationError",
+        "庆余年: OSError",
+        "开端: OSError"
+      ]
     }
   ],
   "summary": {
-    "sources": 21,
+    "sources": 22,
     "enabled": 14,
-    "automatic": 7,
+    "automatic": 8,
     "automaticEnabled": 5,
     "verifiedNow": 0,
-    "responded": 32,
-    "valid": 27,
+    "responded": 35,
+    "valid": 29,
     "runIncomplete": false
   }
 }

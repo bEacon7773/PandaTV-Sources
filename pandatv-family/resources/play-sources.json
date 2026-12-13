@@ -1,5 +1,5 @@
 {
-  "version": 1797152561,
+  "version": 1797152562,
   "verifiedAt": "2026-12-13",
   "maxDropRatio": 0.15,
   "foreignBlockMaxSeconds": 60,
@@ -146,10 +146,28 @@
       "fingerprints": []
     },
     {
+      "key": "auto-47995de4af3a",
+      "name": "量子",
+      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "enabled": true,
+      "priority": 27,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "auto-4a09a72ed0ec",
+      "name": "光速",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "enabled": false,
+      "priority": 24,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
       "key": "auto-7c573dd6bc10",
       "name": "虎牙",
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "enabled": true,
+      "enabled": false,
       "priority": 24,
       "adPaths": [],
       "fingerprints": []
@@ -216,20 +234,11 @@
       "fingerprints": []
     },
     {
-      "key": "auto-47995de4af3a",
+      "key": "auto-24812b055541",
       "name": "量子",
-      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
       "enabled": false,
       "priority": 27,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "auto-4a09a72ed0ec",
-      "name": "光速",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-      "enabled": false,
-      "priority": 24,
       "adPaths": [],
       "fingerprints": []
     }
