@@ -1463,6 +1463,7 @@ def main():
             }
             compiled = []
             completed = set()
+            finished = 0
             try:
                 for future in as_completed(
                     futures, timeout=max(30, cli.run_timeout + 60)
@@ -1470,6 +1471,12 @@ def main():
                     item = future.result()
                     compiled.append(item)
                     completed.add(id(futures[future]))
+                    finished += 1
+                    print(
+                        f"verified {finished}/{len(futures)}: "
+                        f"{clean_name(item.get('name'), item.get('api'))}",
+                        flush=True,
+                    )
             except FuturesTimeout:
                 run_incomplete = True
             finally:

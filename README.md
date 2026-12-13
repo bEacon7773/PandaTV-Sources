@@ -29,6 +29,9 @@ The GitHub Action in `.github/workflows/update.yml` runs once a day:
 `play-sources.json` is the only file the app consumes. `report.json` and
 `source-pool-state.json` are operational evidence for the next run.
 
+After each publish the workflow purges the jsDelivr branch cache so the app
+does not keep downloading yesterday's manifest.
+
 ## Manual run
 
 ```sh

@@ -49,3 +49,9 @@ jobs:
             git commit -m "Update Panda source manifest"
             git push
           fi
+
+      - name: Purge jsDelivr cache
+        run: |
+          curl --fail --silent --show-error \
+            --retry 5 --retry-delay 5 --max-time 20 \
+            "https://purge.jsdelivr.net/gh/bEacon7773/PandaTV-Sources@main/play-sources.json"
