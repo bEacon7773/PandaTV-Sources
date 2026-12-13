@@ -1,0 +1,51 @@
+name: Update Panda source manifest
+
+on:
+  schedule:
+    - cron: "23 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: panda-source-manifest
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Discover and verify playable sources
+        run: |
+          python3 scripts/source_pool.py \
+            --baseline pandatv-family/resources/play-sources.json \
+            --publish-dir . \
+            --state-file source-pool-state.json \
+            --report-file report.json \
+            --discover-configs \
+            --discover-limit 60 \
+            --workers 8 \
+            --timeout 8 \
+            --max-enabled 14 \
+            --max-auto-enabled 5 \
+            --update-bundled
+
+      - name: Commit changed results
+        run: |
+          git config user.name "Panda Source Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add play-sources.json report.json source-pool-state.json pandatv-family/resources/play-sources.json
+          if git diff --cached --quiet; then
+            echo "No manifest changes"
+          else
+            git commit -m "Update Panda source manifest"
+            git push
+          fi
