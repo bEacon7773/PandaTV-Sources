@@ -25,11 +25,11 @@ The pipeline:
 1. Read `tvbox-hub`'s curated configuration list and `juhe-subhub`'s merged
    configuration.
 2. Extract only searchable direct `type 0/1` APIs.
-3. Search for three sample titles against every candidate.
+3. Search for six sample titles against every candidate.
 4. Open a real media playlist/segment from matching titles.
 5. Admit a new source only after two consecutive verified runs.
-6. Disable a source only after repeated catalogue failures. Media failures are
-   tracked separately to avoid killing a working source after one bad probe.
+6. Disable a source after repeated catalogue failures or sustained media
+   failures. One bad probe never removes a source immediately.
 
 `play-sources.json` is the only file the app consumes. `report.json` and
 `source-pool-state.json` are operational evidence for the next run.
