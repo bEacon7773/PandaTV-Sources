@@ -1,6 +1,6 @@
 {
-  "version": 1797152562,
-  "verifiedAt": "2026-12-13",
+  "version": 1797152563,
+  "verifiedAt": "2026-12-14",
   "maxDropRatio": 0.15,
   "foreignBlockMaxSeconds": 60,
   "sources": [
@@ -146,10 +146,19 @@
       "fingerprints": []
     },
     {
+      "key": "auto-24812b055541",
+      "name": "量子",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "enabled": true,
+      "priority": 27,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
       "key": "auto-47995de4af3a",
       "name": "量子",
       "api": "https://lzizy1.com/api.php/provide/vod/",
-      "enabled": true,
+      "enabled": false,
       "priority": 27,
       "adPaths": [],
       "fingerprints": []
@@ -230,15 +239,6 @@
       "api": "https://jyzyapi.com/api.php/provide/vod/",
       "enabled": false,
       "priority": 32,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "auto-24812b055541",
-      "name": "量子",
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "enabled": false,
-      "priority": 27,
       "adPaths": [],
       "fingerprints": []
     }
