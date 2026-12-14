@@ -16,7 +16,7 @@ manifest.
 ## Daily pipeline
 
 The GitHub Action in `.github/workflows/update.yml` checks every six hours. It
-skips work when `report.json` is less than 20 hours old, so a healthy day still
+skips work when `report.json` is less than 19 hours old, so a healthy day still
 produces one fresh manifest. Four scheduled opportunities make the pipeline
 recover automatically when GitHub's cron scheduler delays or misses one slot.
 
@@ -43,7 +43,7 @@ GitHub cron is best-effort and can silently miss a new repository's schedule.
 The macOS launch agent `com.beacon.pandatv-sources` runs
 `scripts/fallback_trigger.sh` every six hours and on login. It checks the latest
 successful workflow run and triggers `workflow_dispatch` only when the last
-success is older than 20 hours. It does nothing while a run is already queued or
+success is older than 19 hours. It does nothing while a run is already queued or
 in progress, so it cannot duplicate the GitHub schedule.
 
 Install or refresh it with:

@@ -47,7 +47,7 @@ jobs:
               if generated.tzinfo is None:
                   generated = generated.replace(tzinfo=dt.timezone.utc)
               age = dt.datetime.now(dt.timezone.utc) - generated
-              fresh = age < dt.timedelta(hours=20)
+              fresh = age < dt.timedelta(hours=19)
           except Exception as error:
               print(f"freshness check could not read report.json: {error}")
 

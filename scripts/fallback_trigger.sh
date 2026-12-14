@@ -5,7 +5,7 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 REPO="bEacon7773/PandaTV-Sources"
 WORKFLOW="update.yml"
-MAX_AGE_SECONDS=$((20 * 60 * 60))
+MAX_AGE_SECONDS=$((19 * 60 * 60))
 
 now=$(date -u +%s)
 last_success=$(gh run list \
