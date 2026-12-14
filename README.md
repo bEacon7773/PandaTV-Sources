@@ -15,7 +15,12 @@ manifest.
 
 ## Daily pipeline
 
-The GitHub Action in `.github/workflows/update.yml` runs once a day:
+The GitHub Action in `.github/workflows/update.yml` checks every six hours. It
+skips work when `report.json` is less than 20 hours old, so a healthy day still
+produces one fresh manifest. Four scheduled opportunities make the pipeline
+recover automatically when GitHub's cron scheduler delays or misses one slot.
+
+The pipeline:
 
 1. Read `tvbox-hub`'s curated configuration list and `juhe-subhub`'s merged
    configuration.
@@ -31,6 +36,25 @@ The GitHub Action in `.github/workflows/update.yml` runs once a day:
 
 After each publish the workflow purges the jsDelivr branch cache so the app
 does not keep downloading yesterday's manifest.
+
+## Local fallback
+
+GitHub cron is best-effort and can silently miss a new repository's schedule.
+The macOS launch agent `com.beacon.pandatv-sources` runs
+`scripts/fallback_trigger.sh` every six hours and on login. It checks the latest
+successful workflow run and triggers `workflow_dispatch` only when the last
+success is older than 20 hours. It does nothing while a run is already queued or
+in progress, so it cannot duplicate the GitHub schedule.
+
+Install or refresh it with:
+
+```sh
+chmod +x scripts/fallback_trigger.sh
+launchctl bootout "gui/$(id -u)/com.beacon.pandatv-sources" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.beacon.pandatv-sources.plist"
+```
+
+The log is written to `~/Library/Logs/pandatv-source-cron.log`.
 
 ## Manual run
 

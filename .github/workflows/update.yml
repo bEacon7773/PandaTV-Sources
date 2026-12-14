@@ -2,8 +2,12 @@ name: Update Panda source manifest
 
 on:
   schedule:
-    - cron: "23 21 * * *"
+    - cron: "23 3,9,15,21 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/source_pool.py"
+      - ".github/workflows/update.yml"
 
 permissions:
   contents: write
@@ -23,7 +27,37 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check manifest freshness
+        id: freshness
+        run: |
+          if [[ "${{ github.event_name }}" != "schedule" ]]; then
+            echo "fresh=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import datetime as dt
+          import json
+          import os
+          from pathlib import Path
+
+          fresh = False
+          try:
+              report = json.loads(Path("report.json").read_text())
+              generated = dt.datetime.fromisoformat(report["generatedAt"])
+              if generated.tzinfo is None:
+                  generated = generated.replace(tzinfo=dt.timezone.utc)
+              age = dt.datetime.now(dt.timezone.utc) - generated
+              fresh = age < dt.timedelta(hours=20)
+          except Exception as error:
+              print(f"freshness check could not read report.json: {error}")
+
+          print(f"fresh={str(fresh).lower()}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              output.write(f"fresh={str(fresh).lower()}\n")
+          PY
+
       - name: Discover and verify playable sources
+        if: steps.freshness.outputs.fresh != 'true'
         run: |
           python3 scripts/source_pool.py \
             --baseline pandatv-family/resources/play-sources.json \
@@ -39,6 +73,7 @@ jobs:
             --update-bundled
 
       - name: Commit changed results
+        if: steps.freshness.outputs.fresh != 'true'
         run: |
           git config user.name "Panda Source Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -51,6 +86,7 @@ jobs:
           fi
 
       - name: Purge jsDelivr cache
+        if: steps.freshness.outputs.fresh != 'true'
         run: |
           curl --fail --silent --show-error \
             --retry 5 --retry-delay 5 --max-time 20 \
