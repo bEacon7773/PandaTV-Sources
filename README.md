@@ -41,7 +41,7 @@ does not keep downloading yesterday's manifest.
 
 GitHub cron is best-effort and can silently miss a new repository's schedule.
 The macOS launch agent `com.beacon.pandatv-sources` runs
-`scripts/fallback_trigger.sh` every six hours and on login. It checks the latest
+`scripts/fallback_trigger.sh` every two hours and on login. It checks the latest
 successful workflow run and triggers `workflow_dispatch` only when the last
 success is older than 19 hours. It does nothing while a run is already queued or
 in progress, so it cannot duplicate the GitHub schedule.
