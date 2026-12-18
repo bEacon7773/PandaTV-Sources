@@ -1,6 +1,6 @@
 {
-  "version": 1797152563,
-  "verifiedAt": "2026-12-14",
+  "version": 1797152564,
+  "verifiedAt": "2026-12-18",
   "maxDropRatio": 0.15,
   "foreignBlockMaxSeconds": 60,
   "sources": [
@@ -191,15 +191,6 @@
       "fingerprints": []
     },
     {
-      "key": "huya",
-      "name": "虎牙资源",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/",
-      "enabled": false,
-      "priority": 42,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
       "key": "bfzy",
       "name": "暴风资源",
       "api": "https://bfzyapi.com/api.php/provide/vod/",
@@ -239,6 +230,15 @@
       "api": "https://jyzyapi.com/api.php/provide/vod/",
       "enabled": false,
       "priority": 32,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "huya",
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 42,
       "adPaths": [],
       "fingerprints": []
     }
