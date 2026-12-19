@@ -1,6 +1,6 @@
 {
-  "version": 1797152564,
-  "verifiedAt": "2026-12-18",
+  "version": 1797152565,
+  "verifiedAt": "2026-12-19",
   "maxDropRatio": 0.15,
   "foreignBlockMaxSeconds": 60,
   "sources": [
@@ -23,38 +23,6 @@
       "fingerprints": []
     },
     {
-      "key": "ffzy",
-      "name": "非凡资源",
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 90,
-      "adPaths": [],
-      "fingerprints": [
-        [
-          4.866667,
-          3.333333,
-          5.6,
-          2.866667,
-          2.966667
-        ],
-        [
-          6.033333,
-          3.333333,
-          5.766667,
-          2.233333
-        ]
-      ]
-    },
-    {
-      "key": "ukzy",
-      "name": "U酷资源",
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 88,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
       "key": "hongniu",
       "name": "红牛资源",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
@@ -67,15 +35,6 @@
       ]
     },
     {
-      "key": "ikun",
-      "name": "爱坤资源",
-      "api": "https://ikunzyapi.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 82,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
       "key": "guangsu",
       "name": "光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/",
@@ -83,31 +42,6 @@
       "priority": 78,
       "adPaths": [],
       "fingerprints": []
-    },
-    {
-      "key": "wujin",
-      "name": "无尽资源",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 74,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "360zy",
-      "name": "360资源",
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 60,
-      "adPaths": [],
-      "fingerprints": [
-        [
-          5,
-          5,
-          5,
-          2.567
-        ]
-      ]
     },
     {
       "key": "auto-411dff4a0f00",
@@ -202,6 +136,90 @@
       "fingerprints": []
     },
     {
+      "key": "jyzy",
+      "name": "金鹰资源",
+      "api": "https://jyzyapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 32,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "ffzy",
+      "name": "非凡资源",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 90,
+      "adPaths": [],
+      "fingerprints": [
+        [
+          4.866667,
+          3.333333,
+          5.6,
+          2.866667,
+          2.966667
+        ],
+        [
+          6.033333,
+          3.333333,
+          5.766667,
+          2.233333
+        ]
+      ]
+    },
+    {
+      "key": "ukzy",
+      "name": "U酷资源",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 88,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "ikun",
+      "name": "爱坤资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 82,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "wujin",
+      "name": "无尽资源",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 74,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "360zy",
+      "name": "360资源",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 60,
+      "adPaths": [],
+      "fingerprints": [
+        [
+          5,
+          5,
+          5,
+          2.567
+        ]
+      ]
+    },
+    {
+      "key": "huya",
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 42,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
       "key": "dyttzy",
       "name": "电影天堂",
       "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
@@ -223,24 +241,6 @@
           3.733
         ]
       ]
-    },
-    {
-      "key": "jyzy",
-      "name": "金鹰资源",
-      "api": "https://jyzyapi.com/api.php/provide/vod/",
-      "enabled": false,
-      "priority": 32,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "huya",
-      "name": "虎牙资源",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/",
-      "enabled": false,
-      "priority": 42,
-      "adPaths": [],
-      "fingerprints": []
     }
   ]
 }
