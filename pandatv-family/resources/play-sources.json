@@ -1,27 +1,9 @@
 {
-  "version": 1797152565,
-  "verifiedAt": "2026-12-19",
+  "version": 1797152566,
+  "verifiedAt": "2026-12-21",
   "maxDropRatio": 0.15,
   "foreignBlockMaxSeconds": 60,
   "sources": [
-    {
-      "key": "lzi",
-      "name": "量子资源",
-      "api": "https://cj.lzcaiji.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 95,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "modu",
-      "name": "魔都资源",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 92,
-      "adPaths": [],
-      "fingerprints": []
-    },
     {
       "key": "hongniu",
       "name": "红牛资源",
@@ -44,15 +26,6 @@
       "fingerprints": []
     },
     {
-      "key": "auto-411dff4a0f00",
-      "name": "优质",
-      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-      "enabled": true,
-      "priority": 35,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
       "key": "auto-5a39ae9ba526",
       "name": "豪华",
       "api": "https://hhzyapi.com/api.php/provide/vod/",
@@ -62,46 +35,10 @@
       "fingerprints": []
     },
     {
-      "key": "auto-723c5c79ff12",
-      "name": "新浪",
-      "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/",
-      "enabled": true,
-      "priority": 33,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "auto-6ff10d05c4f8",
-      "name": "暴风",
-      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 28,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "auto-24812b055541",
-      "name": "量子",
-      "api": "https://cj.lziapi.com/api.php/provide/vod/",
-      "enabled": true,
-      "priority": 27,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "auto-47995de4af3a",
-      "name": "量子",
-      "api": "https://lzizy1.com/api.php/provide/vod/",
-      "enabled": false,
-      "priority": 27,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
       "key": "auto-4a09a72ed0ec",
       "name": "光速",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-      "enabled": false,
+      "enabled": true,
       "priority": 24,
       "adPaths": [],
       "fingerprints": []
@@ -110,29 +47,9 @@
       "key": "auto-7c573dd6bc10",
       "name": "虎牙",
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "enabled": false,
+      "enabled": true,
       "priority": 24,
       "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "subo",
-      "name": "速播资源",
-      "api": "https://subocaiji.com/api.php/provide/vod/",
-      "enabled": false,
-      "priority": 45,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "bfzy",
-      "name": "暴风资源",
-      "api": "https://bfzyapi.com/api.php/provide/vod/",
-      "enabled": false,
-      "priority": 40,
-      "adPaths": [
-        "/video/adjump/"
-      ],
       "fingerprints": []
     },
     {
@@ -141,6 +58,24 @@
       "api": "https://jyzyapi.com/api.php/provide/vod/",
       "enabled": false,
       "priority": 32,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "lzi",
+      "name": "量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 95,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "modu",
+      "name": "魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 92,
       "adPaths": [],
       "fingerprints": []
     },
@@ -211,11 +146,40 @@
       ]
     },
     {
+      "key": "subo",
+      "name": "速播资源",
+      "api": "https://subocaiji.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 45,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
       "key": "huya",
       "name": "虎牙资源",
       "api": "https://www.huyaapi.com/api.php/provide/vod/",
       "enabled": false,
       "priority": 42,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "bfzy",
+      "name": "暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 40,
+      "adPaths": [
+        "/video/adjump/"
+      ],
+      "fingerprints": []
+    },
+    {
+      "key": "auto-411dff4a0f00",
+      "name": "优质",
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "enabled": false,
+      "priority": 35,
       "adPaths": [],
       "fingerprints": []
     },
@@ -241,6 +205,42 @@
           3.733
         ]
       ]
+    },
+    {
+      "key": "auto-723c5c79ff12",
+      "name": "新浪",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/",
+      "enabled": false,
+      "priority": 33,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "auto-6ff10d05c4f8",
+      "name": "暴风",
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 28,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "auto-24812b055541",
+      "name": "量子",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 27,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "auto-47995de4af3a",
+      "name": "量子",
+      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "enabled": false,
+      "priority": 27,
+      "adPaths": [],
+      "fingerprints": []
     }
   ]
 }
