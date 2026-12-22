@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:40:22.649391+00:00",
+  "generatedAt": "2026-12-22T20:53:56.335872+00:00",
   "samples": [
     "西游记",
     "庆余年",
@@ -17,7 +17,7 @@
   "outageGuard": false,
   "guardReason": null,
   "reusedPrevious": false,
-  "changed": true,
+  "changed": false,
   "candidates": [
     {
       "name": "360",
@@ -29,7 +29,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        1742
+        695
       ],
       "errors": [
         "media OSError",
@@ -47,7 +47,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        443
+        586
       ],
       "errors": [
         "media FetchError",
@@ -65,7 +65,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        571
+        543
       ],
       "errors": [
         "media FetchError",
@@ -83,10 +83,10 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        397
+        756
       ],
       "errors": [
-        "media RemoteDisconnected",
+        "media OSError",
         "media OSError",
         "media OSError"
       ]
@@ -101,7 +101,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        383
+        370
       ],
       "errors": [
         "media RemoteDisconnected",
@@ -119,7 +119,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        428
+        403
       ],
       "errors": [
         "庆余年: OSError",
@@ -137,7 +137,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        477
+        661
       ],
       "errors": [
         "庆余年: OSError",
@@ -155,7 +155,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        681
+        835
       ],
       "errors": [
         "media FetchError",
@@ -173,10 +173,10 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        561
+        768
       ],
       "errors": [
-        "media FetchError",
+        "media OSError",
         "media OSError",
         "media OSError"
       ]
@@ -191,7 +191,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        742
+        429
       ],
       "errors": [
         "media OSError",
@@ -209,7 +209,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        570
+        466
       ],
       "errors": [
         "media FetchError",
@@ -227,7 +227,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        450
+        359
       ],
       "errors": [
         "庆余年: OSError",
@@ -245,7 +245,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        448
+        401
       ],
       "errors": [
         "media RemoteDisconnected",
@@ -279,7 +279,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        348
+        414
       ],
       "errors": [
         "media RemoteDisconnected",
@@ -297,7 +297,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        910
+        843
       ],
       "errors": [
         "庆余年: OSError",
@@ -315,7 +315,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        1543
+        1558
       ],
       "errors": [
         "庆余年: OSError",
@@ -333,7 +333,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        805
+        997
       ],
       "errors": [
         "庆余年: OSError",
@@ -351,7 +351,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        1564
+        1461
       ],
       "errors": [
         "庆余年: OSError",
@@ -369,7 +369,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        387
+        425
       ],
       "errors": [
         "庆余年: OSError",
@@ -387,7 +387,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        1133
+        825
       ],
       "errors": [
         "media FetchError",
@@ -405,7 +405,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        315
+        436
       ],
       "errors": [
         "media OSError",
@@ -439,7 +439,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        400
+        399
       ],
       "errors": [
         "media OSError",
@@ -489,7 +489,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        578
+        577
       ],
       "errors": [
         "庆余年: OSError",
@@ -505,14 +505,12 @@
       "searchHits": 0,
       "playHits": 0,
       "catalogueOk": 0,
-      "responded": 1,
-      "latencyMs": [
-        741
-      ],
+      "responded": 0,
+      "latencyMs": [],
       "errors": [
-        "西游记: JSONDecodeError",
-        "庆余年: OSError",
-        "开端: OSError"
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
       ]
     },
     {
@@ -557,7 +555,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        327
+        357
       ],
       "errors": [
         "庆余年: OSError",
@@ -575,7 +573,7 @@
       "catalogueOk": 0,
       "responded": 1,
       "latencyMs": [
-        379
+        345
       ],
       "errors": [
         "西游记: JSONDecodeError",
@@ -641,7 +639,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        2057
+        1955
       ],
       "errors": [
         "庆余年: OSError",
@@ -659,7 +657,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        422
+        404
       ],
       "errors": [
         "media RemoteDisconnected",
@@ -677,7 +675,7 @@
       "catalogueOk": 0,
       "responded": 1,
       "latencyMs": [
-        291
+        350
       ],
       "errors": [
         "西游记: JSONDecodeError",
@@ -711,7 +709,7 @@
       "catalogueOk": 0,
       "responded": 1,
       "latencyMs": [
-        689
+        886
       ],
       "errors": [
         "西游记: JSONDecodeError",
@@ -729,7 +727,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        1146
+        1078
       ],
       "errors": [
         "media OSError",
@@ -747,7 +745,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        531
+        583
       ],
       "errors": [
         "庆余年: OSError",
@@ -781,7 +779,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        208
+        295
       ],
       "errors": [
         "media OSError",
@@ -831,7 +829,7 @@
       "catalogueOk": 0,
       "responded": 1,
       "latencyMs": [
-        310
+        386
       ],
       "errors": [
         "西游记: JSONDecodeError",
@@ -849,7 +847,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        2067
+        1951
       ],
       "errors": [
         "media OSError",
@@ -883,7 +881,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        955
+        1072
       ],
       "errors": [
         "庆余年: OSError",
@@ -901,7 +899,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        534
+        402
       ],
       "errors": [
         "media OSError",
@@ -919,7 +917,7 @@
       "catalogueOk": 0,
       "responded": 1,
       "latencyMs": [
-        259
+        411
       ],
       "errors": [
         "西游记: JSONDecodeError",
@@ -937,7 +935,7 @@
       "catalogueOk": 0,
       "responded": 1,
       "latencyMs": [
-        856
+        860
       ],
       "errors": [
         "西游记: JSONDecodeError",
@@ -955,7 +953,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        1032
+        1109
       ],
       "errors": [
         "media FetchError",
@@ -1021,7 +1019,7 @@
       "catalogueOk": 1,
       "responded": 1,
       "latencyMs": [
-        661
+        620
       ],
       "errors": [
         "media FetchError",
@@ -1037,14 +1035,12 @@
       "searchHits": 0,
       "playHits": 0,
       "catalogueOk": 0,
-      "responded": 1,
-      "latencyMs": [
-        618
-      ],
+      "responded": 0,
+      "latencyMs": [],
       "errors": [
-        "西游记: JSONDecodeError",
-        "庆余年: OSError",
-        "开端: OSError"
+        "西游记: OSError",
+        "庆余年: ValueError",
+        "开端: ValueError"
       ]
     },
     {
@@ -1073,7 +1069,7 @@
       "catalogueOk": 0,
       "responded": 1,
       "latencyMs": [
-        928
+        1664
       ],
       "errors": [
         "西游记: JSONDecodeError",
@@ -1088,7 +1084,7 @@
     "automatic": 8,
     "automaticEnabled": 3,
     "verifiedNow": 0,
-    "responded": 43,
+    "responded": 41,
     "valid": 34,
     "runIncomplete": false
   }
