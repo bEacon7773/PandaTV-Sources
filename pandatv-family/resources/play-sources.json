@@ -1,6 +1,6 @@
 {
-  "version": 1797152567,
-  "verifiedAt": "2026-12-25",
+  "version": 1797152568,
+  "verifiedAt": "2026-12-29",
   "maxDropRatio": 0.15,
   "foreignBlockMaxSeconds": 60,
   "sources": [
@@ -22,6 +22,15 @@
       "api": "https://jyzyapi.com/api.php/provide/vod/",
       "enabled": true,
       "priority": 32,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "auto-7c573dd6bc10",
+      "name": "虎牙",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "enabled": false,
+      "priority": 24,
       "adPaths": [],
       "fingerprints": []
     },
@@ -228,15 +237,6 @@
       "key": "auto-4a09a72ed0ec",
       "name": "光速",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-      "enabled": false,
-      "priority": 24,
-      "adPaths": [],
-      "fingerprints": []
-    },
-    {
-      "key": "auto-7c573dd6bc10",
-      "name": "虎牙",
-      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
       "enabled": false,
       "priority": 24,
       "adPaths": [],
